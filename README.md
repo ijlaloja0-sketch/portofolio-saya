@@ -41,6 +41,16 @@ Cukup edit **`config/portofolio.php`** untuk mengganti:
 
 Setelah mengubah file CSS/JS di `public/assets/`, naikkan nilai `meta.asset_version` di `config/portofolio.php` agar browser memuat file terbaru.
 
+## Deploy ke Vercel
+
+Proyek ini sudah dilengkapi `vercel.json`, `api/index.php`, dan `.vercelignore` (runtime `vercel-php@0.8.0` / PHP 8.4).
+
+1. Buka [vercel.com](https://vercel.com) → **Add New Project** → impor repo GitHub `portofolio-saya`.
+2. Tambahkan **Environment Variables** di pengaturan proyek Vercel:
+   - `APP_KEY` — hasil dari perintah `php artisan key:generate --show`
+   - `APP_URL` — URL Vercel kamu (contoh: `https://portofolio-saya.vercel.app`)
+3. Klik **Deploy**.
+
 ## Pengujian
 
 ```powershell
