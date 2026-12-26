@@ -1,28 +1,48 @@
-# Portofolio Roja Ijlal
+# Portofolio Roja Ijlal — Versi Laravel
 
-Website portofolio **Roja Ijlal** (mahasiswa Ilmu Komputer, Universitas Bina Bangsa Getsempena) dengan tema **Neo-Brutalism**.
+Website portofolio **Roja Ijlal** bertema **Neo-Brutalism** yang dibangun ulang menggunakan **Laravel 13** (PHP 8.4) dengan struktur MVC dan Blade template yang rapi.
 
-## Struktur Repository
+## Fitur & Struktur
 
-```text
-portofolio-saya/
-├── laravel-portofolio/   # Versi utama — proyek Laravel 13 lengkap (animasi terbaru)
-└── versi-statis/         # Versi arsip — HTML statis (index.html + assets/) & Blade satu file
-```
+- **`routes/web.php`** — Route `/` (`PortofolioController@index`) dan redirect `/portofolio` → `/`.
+- **`app/Http/Controllers/PortofolioController.php`** — Mengirim data portofolio dari `config/portofolio.php` ke view Blade.
+- **`config/portofolio.php`** — Satu tempat untuk mengubah data profil, email, kampus, navigasi, ticker/marquee, riwayat pendidikan, dan daftar kegiatan.
+- **`resources/views/layouts/app.blade.php`** — Layout utama (meta/OG tags, favicon, CSS/JS lewat helper `asset()`).
+- **`resources/views/partials/`** — Partial Blade: `ticker.blade.php`, `header.blade.php`, `footer.blade.php`.
+- **`resources/views/portofolio.blade.php`** — Konten utama (Hero, Marquee, Tentang, Pendidikan, Kegiatan, Kontak).
+- **`public/assets/`** — Salinan CSS, JavaScript, font lokal (`Archivo Black`, `Plus Jakarta Sans`, `Space Mono`), favicon, dan foto.
+- **`tests/Feature/PortofolioTest.php`** — Pengujian otomatis halaman portofolio dan redirect route.
 
-## Menjalankan Versi Laravel (Utama)
+## Cara Menjalankan
 
-```bash
-cd laravel-portofolio
-composer install
-cp .env.example .env
-php artisan key:generate
-php artisan migrate
+```powershell
 php artisan serve
 ```
 
-Lalu buka `http://127.0.0.1:8000` di browser. Dokumentasi lengkap ada di [`laravel-portofolio/README.md`](laravel-portofolio/README.md).
+Lalu buka `http://127.0.0.1:8000` di browser.
 
-## Membuka Versi Statis
+> Jika baru pertama kali menjalankan di komputer lain:
+> ```powershell
+> composer install
+> copy .env.example .env
+> php artisan key:generate
+> php artisan migrate
+> php artisan serve
+> ```
 
-Buka langsung `versi-statis/index.html` di browser tanpa server. Dokumentasi lengkap ada di [`versi-statis/README.md`](versi-statis/README.md).
+## Kustomisasi Data
+
+Cukup edit **`config/portofolio.php`** untuk mengganti:
+- Nama, kampus, jurusan, fokus, dan teks stiker
+- Alamat email kontak (`profile.email`)
+- Daftar navigasi, ticker, dan marquee
+- Riwayat pendidikan (`education`)
+- Konten & foto kegiatan (`hiking` dan `activities`)
+
+Setelah mengubah file CSS/JS di `public/assets/`, naikkan nilai `meta.asset_version` di `config/portofolio.php` agar browser memuat file terbaru.
+
+## Pengujian
+
+```powershell
+php artisan test
+```
