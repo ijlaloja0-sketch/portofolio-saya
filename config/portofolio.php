@@ -24,7 +24,7 @@ return [
         'hobby_summary' => 'Hiking, lari casual & badminton',
         'photo' => 'assets/img/roja-ijlal.jpg',
         'photo_filename' => 'roja_ijlal.jpg',
-        'photo_alt' => 'Potret Roja Ijlal mengenakan kemeja putih dengan latar berwarna merah',
+        'photo_alt' => 'Roja Ijlal mengenakan topi dan rompi perlengkapan outdoor di area berumput saat malam hari',
         'email' => 'ijlaloja0@gmail.com',
         'stickers' => [
             'Calon Developer',
@@ -70,14 +70,14 @@ return [
         ],
         [
             'num' => '03',
-            'school' => 'SMP Negeri 2 Lama Inong',
+            'school' => 'MTSS Lama Inong',
             'major' => null,
             'level' => 'Sekolah Menengah Pertama',
             'delay' => 100,
         ],
         [
             'num' => '04',
-            'school' => 'SD Negeri 1 Meulaboh',
+            'school' => 'SD Negeri 1 Tegal Sari',
             'major' => null,
             'level' => 'Sekolah Dasar',
             'delay' => 150,
