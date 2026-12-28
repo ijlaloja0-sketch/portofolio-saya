@@ -20,6 +20,7 @@ class PortofolioController extends Controller
             'education' => config('portofolio.education'),
             'hiking' => config('portofolio.hiking'),
             'activities' => config('portofolio.activities'),
+            'socials' => config('portofolio.socials'),
         ]);
     }
 }

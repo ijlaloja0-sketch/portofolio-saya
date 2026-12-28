@@ -188,7 +188,7 @@
                           <path d="M58 142 C 90 122 114 164 110 122 S 68 86 98 68 S 130 84 132 60" stroke-width="9" stroke-dasharray="0.5 22"/>
                           <circle cx="58" cy="142" r="12" fill="currentColor" stroke="none"/>
                           <path d="M134 34 c-13 0 -23 9 -23 22 c0 17 23 36 23 36 s23 -19 23 -36 c0 -13 -10 -22 -23 -22 z" fill="currentColor" stroke="none"/>
-                          <circle cx="134" cy="56" r="8" fill="#fbfcfa" stroke="none"/>
+                          <circle cx="134" cy="56" r="8" fill="#07130c" stroke="none"/>
                         </g>
                       </svg>
                     @else
@@ -222,13 +222,31 @@
         <p class="contact-text">Saya terbuka untuk diskusi, kolaborasi, atau sekadar bertukar pikiran seputar dunia web development.</p>
       </div>
 
-      {{-- Email kontak diatur dari config/portofolio.php --}}
+      {{-- Email & media sosial diatur dari config/portofolio.php --}}
       <div class="contact-actions">
         <a class="btn btn-mail" href="mailto:{{ $profile['email'] }}">
           Kirim Email
           <svg class="icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="square" stroke-linejoin="miter" aria-hidden="true"><path d="M6 18 18 6M8 6h10v10"/></svg>
         </a>
         <a class="contact-mail" href="mailto:{{ $profile['email'] }}">{{ $profile['email'] }}</a>
+
+        @if (! empty($socials))
+          <ul class="social-list" aria-label="Media sosial">
+            @foreach ($socials as $social)
+              <li>
+                <a class="social-link" href="{{ $social['href'] }}" target="_blank" rel="noopener noreferrer" aria-label="{{ $social['label'] }}: {{ $social['handle'] }}">
+                  <span class="social-icon" aria-hidden="true">
+                    @include('partials.social-icon', ['platform' => $social['platform']])
+                  </span>
+                  <span class="social-meta">
+                    <span class="social-label">{{ $social['label'] }}</span>
+                    <span class="social-handle">{{ $social['handle'] }}</span>
+                  </span>
+                </a>
+              </li>
+            @endforeach
+          </ul>
+        @endif
       </div>
     </div>
   </section>

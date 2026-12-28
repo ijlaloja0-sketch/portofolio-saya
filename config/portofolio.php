@@ -8,7 +8,7 @@ return [
         'author' => 'Roja Ijlal',
         'theme_color' => '#050b07',
         'locale' => 'id_ID',
-        'asset_version' => '11',
+        'asset_version' => '12',
     ],
 
     'profile' => [
@@ -129,6 +129,27 @@ return [
             'alt' => 'Roja Ijlal bermain badminton di lapangan indoor hijau dengan raket di tangan',
             'caption' => 'Di lapangan',
             'delay' => 140,
+        ],
+    ],
+
+    'socials' => [
+        [
+            'platform' => 'whatsapp',
+            'label' => 'WhatsApp',
+            'handle' => '+62 822-4739-8109',
+            'href' => 'https://wa.me/6282247398109',
+        ],
+        [
+            'platform' => 'instagram',
+            'label' => 'Instagram',
+            'handle' => '@oja_ijlal',
+            'href' => 'https://www.instagram.com/oja_ijlal',
+        ],
+        [
+            'platform' => 'tiktok',
+            'label' => 'TikTok',
+            'handle' => '@ojaa2006',
+            'href' => 'https://www.tiktok.com/@ojaa2006',
         ],
     ],
 ];
