@@ -8,7 +8,7 @@ return [
         'author' => 'Roja Ijlal',
         'theme_color' => '#050b07',
         'locale' => 'id_ID',
-        'asset_version' => '13',
+        'asset_version' => '14',
     ],
 
     'profile' => [

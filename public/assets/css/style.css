@@ -1367,27 +1367,6 @@ mark {
   color: var(--emerald);
   text-shadow: 0 0 12px var(--emerald);
 }
-.footer-nav {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px 24px;
-  font-family: var(--font-mono);
-  font-weight: 700;
-  font-size: .68rem;
-  letter-spacing: .12em;
-  line-height: 1.5;
-  text-transform: uppercase;
-}
-.footer-nav a {
-  color: var(--text-soft);
-  text-decoration: none;
-  border-bottom: 1px solid transparent;
-  transition: color .15s, border-color .15s;
-}
-.footer-nav a:hover {
-  color: var(--emerald-bright);
-  border-bottom-color: var(--emerald);
-}
 .footer-socials {
   display: flex;
   align-items: center;

@@ -3,12 +3,6 @@
   <div class="wrap footer-inner">
     <p class="footer-brand">{{ $profile['full_name'] }}<span class="footer-dot" aria-hidden="true">.</span></p>
 
-    <nav class="footer-nav" aria-label="Navigasi footer">
-      @foreach ($nav as $item)
-        <a href="{{ $item['href'] }}">{{ $item['label'] }}</a>
-      @endforeach
-    </nav>
-
     @if (! empty($socials))
       <ul class="footer-socials" aria-label="Media sosial">
         @foreach ($socials as $social)
