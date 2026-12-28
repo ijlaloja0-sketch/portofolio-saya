@@ -6,9 +6,9 @@ return [
         'description' => 'Portofolio Roja Ijlal, mahasiswa Ilmu Komputer di Universitas Bina Bangsa Getsempena yang ingin menjadi developer dan sedang belajar membangun web dengan Laravel.',
         'og_description' => 'Mahasiswa Ilmu Komputer di Universitas Bina Bangsa Getsempena yang ingin menjadi developer dan sedang belajar membangun web dengan Laravel.',
         'author' => 'Roja Ijlal',
-        'theme_color' => '#111110',
+        'theme_color' => '#050b07',
         'locale' => 'id_ID',
-        'asset_version' => '9',
+        'asset_version' => '11',
     ],
 
     'profile' => [
@@ -23,8 +23,7 @@ return [
         'learning' => 'Membangun web dengan Laravel',
         'hobby_summary' => 'Hiking, lari casual & badminton',
         'photo' => 'assets/img/roja-ijlal.jpg',
-        'photo_filename' => 'roja_ijlal.jpg',
-        'photo_alt' => 'Roja Ijlal mengenakan topi dan rompi perlengkapan outdoor di area berumput saat malam hari',
+        'photo_alt' => 'Roja Ijlal duduk di atas batu di tepi laut sambil memancing dengan latar perbukitan hijau saat senja',
         'email' => 'ijlaloja0@gmail.com',
         'stickers' => [
             'Calon Developer',

@@ -26,8 +26,7 @@
 
       <div class="hero-visual">
         <figure class="hero-figure">
-          <div class="photo-bar" aria-hidden="true"><span>{{ $profile['photo_filename'] }}</span></div>
-          <img src="{{ asset($profile['photo']) }}" alt="{{ $profile['photo_alt'] }}" width="1152" height="1536" fetchpriority="high" decoding="async">
+          <img src="{{ asset($profile['photo']) }}" alt="{{ $profile['photo_alt'] }}" width="960" height="1280" fetchpriority="high" decoding="async">
           <figcaption><span>{{ $profile['full_name'] }}</span><span>{{ $profile['major'] }}</span></figcaption>
         </figure>
         <span class="sticker sticker--one" aria-hidden="true">{{ $profile['stickers'][0] }}</span>
