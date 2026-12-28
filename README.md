@@ -1,6 +1,6 @@
 # Portofolio Roja Ijlal — Versi Laravel
 
-Website portofolio **Roja Ijlal** bertema **Dark Gothic Emerald** yang dibangun ulang menggunakan **Laravel 13** (PHP 8.4) dengan struktur MVC dan Blade template yang rapi.
+Website portofolio **Roja Ijlal** bertema **Neo-Brutalism** yang dibangun ulang menggunakan **Laravel 13** (PHP 8.4) dengan struktur MVC dan Blade template yang rapi.
 
 ## Fitur & Struktur
 
@@ -10,7 +10,7 @@ Website portofolio **Roja Ijlal** bertema **Dark Gothic Emerald** yang dibangun 
 - **`resources/views/layouts/app.blade.php`** — Layout utama (meta/OG tags, favicon, CSS/JS lewat helper `asset()`).
 - **`resources/views/partials/`** — Partial Blade: `ticker.blade.php`, `header.blade.php`, `footer.blade.php`.
 - **`resources/views/portofolio.blade.php`** — Konten utama (Hero, Marquee, Tentang, Pendidikan, Kegiatan, Kontak).
-- **`public/assets/`** — Salinan CSS, JavaScript, font lokal (`Cinzel`, `Plus Jakarta Sans`, `Space Mono`), favicon, dan foto.
+- **`public/assets/`** — Salinan CSS, JavaScript, font lokal (`Archivo Black`, `Plus Jakarta Sans`, `Space Mono`), favicon, dan foto.
 - **`tests/Feature/PortofolioTest.php`** — Pengujian otomatis halaman portofolio dan redirect route.
 
 ## Cara Menjalankan
