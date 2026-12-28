@@ -6,7 +6,7 @@ Website portofolio **Roja Ijlal** bertema **Neo-Brutalism** yang dibangun ulang 
 
 - **`routes/web.php`** — Route `/` (`PortofolioController@index`) dan redirect `/portofolio` → `/`.
 - **`app/Http/Controllers/PortofolioController.php`** — Mengirim data portofolio dari `config/portofolio.php` ke view Blade.
-- **`config/portofolio.php`** — Satu tempat untuk mengubah data profil, email, kampus, navigasi, ticker/marquee, riwayat pendidikan, dan daftar kegiatan.
+- **`config/portofolio.php`** — Satu tempat untuk mengubah data profil, media sosial, kampus, navigasi, ticker/marquee, riwayat pendidikan, dan daftar kegiatan.
 - **`resources/views/layouts/app.blade.php`** — Layout utama (meta/OG tags, favicon, CSS/JS lewat helper `asset()`).
 - **`resources/views/partials/`** — Partial Blade: `ticker.blade.php`, `header.blade.php`, `footer.blade.php`.
 - **`resources/views/portofolio.blade.php`** — Konten utama (Hero, Marquee, Tentang, Pendidikan, Kegiatan, Kontak).
@@ -34,7 +34,7 @@ Lalu buka `http://127.0.0.1:8000` di browser.
 
 Cukup edit **`config/portofolio.php`** untuk mengganti:
 - Nama, kampus, jurusan, fokus, dan teks stiker
-- Alamat email kontak (`profile.email`)
+- Media sosial: WhatsApp, Instagram, dan TikTok (`socials`)
 - Daftar navigasi, ticker, dan marquee
 - Riwayat pendidikan (`education`)
 - Konten & foto kegiatan (`hiking` dan `activities`)

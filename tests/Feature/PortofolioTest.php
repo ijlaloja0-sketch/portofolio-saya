@@ -15,12 +15,16 @@ class PortofolioTest extends TestCase
         $response->assertSee('Ijlal');
         $response->assertSee('Universitas Bina Bangsa Getsempena');
         $response->assertSee('SMK Negeri 1 Aceh Barat Daya');
-        $response->assertSee('SMP Negeri 2 Lama Inong');
-        $response->assertSee('SD Negeri 1 Meulaboh');
+        $response->assertSee('MTSS Lama Inong');
+        $response->assertSee('SD Negeri 1 Tegal Sari');
         $response->assertSee('Hiking');
         $response->assertSee('Lari Casual');
         $response->assertSee('Badminton');
-        $response->assertSee('ijlaloja0@gmail.com');
+        $response->assertSee('https://wa.me/6282247398109');
+        $response->assertSee('@oja_ijlal');
+        $response->assertSee('@ojaa2006');
+        $response->assertDontSee('ijlaloja0@gmail.com');
+        $response->assertDontSee('Kirim Email');
         $response->assertSee('assets/css/style.css');
         $response->assertSee('assets/js/main.js');
     }

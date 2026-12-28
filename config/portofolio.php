@@ -8,7 +8,7 @@ return [
         'author' => 'Roja Ijlal',
         'theme_color' => '#050b07',
         'locale' => 'id_ID',
-        'asset_version' => '12',
+        'asset_version' => '13',
     ],
 
     'profile' => [
@@ -24,7 +24,6 @@ return [
         'hobby_summary' => 'Hiking, lari casual & badminton',
         'photo' => 'assets/img/roja-ijlal.jpg',
         'photo_alt' => 'Roja Ijlal duduk di atas batu di tepi laut sambil memancing dengan latar perbukitan hijau saat senja',
-        'email' => 'ijlaloja0@gmail.com',
         'stickers' => [
             'Calon Developer',
             'Sedang belajar Laravel',

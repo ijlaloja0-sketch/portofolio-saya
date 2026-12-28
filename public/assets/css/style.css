@@ -1267,41 +1267,6 @@ mark {
   gap: 20px;
   justify-self: end;
 }
-.btn-mail {
-  background: linear-gradient(135deg, var(--gold-bright), var(--gold));
-  color: #161006;
-  border-color: var(--gold-bright);
-  box-shadow: 0 14px 30px rgba(0, 0, 0, .5), 0 0 26px var(--glow-gold);
-}
-.btn-mail::before { background: linear-gradient(120deg, var(--emerald-bright), var(--emerald)); }
-.btn-mail:hover,
-.btn-mail:focus-visible {
-  background: linear-gradient(135deg, var(--gold-bright), var(--gold));
-  color: #04120a;
-  border-color: var(--emerald);
-  box-shadow: 0 18px 36px rgba(0, 0, 0, .55), 0 0 28px var(--glow-emerald);
-}
-.contact-mail {
-  margin: -4px -6px;
-  padding: 4px 6px;
-  font-family: var(--font-mono);
-  font-weight: 700;
-  font-size: .86rem;
-  line-height: 1.5;
-  color: var(--gold-bright);
-  text-decoration: underline;
-  text-decoration-color: var(--gold-deep);
-  text-decoration-thickness: 1px;
-  text-underline-offset: 6px;
-  overflow-wrap: anywhere;
-  transition: color .15s, text-decoration-color .15s, text-shadow .15s;
-}
-.contact-mail:hover {
-  color: var(--emerald-bright);
-  text-decoration-color: var(--emerald);
-  text-shadow: 0 0 16px var(--glow-emerald);
-}
-
 /* ---------- Media sosial (IG, TikTok, WhatsApp) ---------- */
 .social-list {
   display: grid;

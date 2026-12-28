@@ -222,14 +222,8 @@
         <p class="contact-text">Saya terbuka untuk diskusi, kolaborasi, atau sekadar bertukar pikiran seputar dunia web development.</p>
       </div>
 
-      {{-- Email & media sosial diatur dari config/portofolio.php --}}
+      {{-- Media sosial diatur dari config/portofolio.php --}}
       <div class="contact-actions">
-        <a class="btn btn-mail" href="mailto:{{ $profile['email'] }}">
-          Kirim Email
-          <svg class="icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="square" stroke-linejoin="miter" aria-hidden="true"><path d="M6 18 18 6M8 6h10v10"/></svg>
-        </a>
-        <a class="contact-mail" href="mailto:{{ $profile['email'] }}">{{ $profile['email'] }}</a>
-
         @if (! empty($socials))
           <ul class="social-list" aria-label="Media sosial">
             @foreach ($socials as $social)
